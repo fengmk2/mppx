@@ -7,6 +7,11 @@ packages:
 strictDepBuilds: true
 blockExoticSubdeps: true
 minimumReleaseAge: 1440
+minimumReleaseAgeExclude:
+  - vite-plus
+  - '@voidzero-dev/*'
+  - oxlint-tsgolint
+  - '@oxlint-tsgolint/*'
 trustPolicy: no-downgrade
 
 onlyBuiltDependencies:
@@ -20,7 +25,7 @@ onlyBuiltDependencies:
 
 overrides:
   mppx: 'workspace:*'
-  vitest: 'npm:@voidzero-dev/vite-plus-test@~0.1.17'
+  vitest: 'npm:@voidzero-dev/vite-plus-test@0.1.20-alpha.4'
   typescript: '~5.9.3'
   ox: '0.14.7'
   viem: '^2.47.5'
